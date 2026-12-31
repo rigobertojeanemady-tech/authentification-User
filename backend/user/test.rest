@@ -1,0 +1,9 @@
+POST http://localhost:8000/user/user/
+content-type : application/json
+
+{
+    "name" : "RIGOBERTO",
+    "email" : "fitahina@mail.com",
+    "password" : 12345,
+    "solde": 4555
+}

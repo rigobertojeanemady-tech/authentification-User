@@ -1,0 +1,11 @@
+# Frontend (Next.js)
+node_modules/
+.next/
+.env*
+
+# Backend (Django)
+venv/
+env/
+__pycache__/
+*.pyc
+db.sqlite3
